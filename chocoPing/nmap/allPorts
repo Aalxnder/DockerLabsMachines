@@ -1,0 +1,5 @@
+# Nmap 7.99 scan initiated Wed Jun 24 14:01:19 2026 as: /usr/lib/nmap/nmap --privileged -p- -sS --min-rate 5000 -vvv -n -Pn -oG allPorts 172.17.0.2
+# Ports scanned: TCP(65535;1-65535) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 172.17.0.2 ()	Status: Up
+Host: 172.17.0.2 ()	Ports: 80/open/tcp//http///	Ignored State: closed (65534)
+# Nmap done at Wed Jun 24 14:01:20 2026 -- 1 IP address (1 host up) scanned in 0.97 seconds
